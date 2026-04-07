@@ -1,0 +1,417 @@
+[2026/04/02 17:20:13] ppocr INFO: Architecture : 
+[2026/04/02 17:20:13] ppocr INFO:     Backbone : 
+[2026/04/02 17:20:13] ppocr INFO:         det : True
+[2026/04/02 17:20:13] ppocr INFO:         name : PPLCNetV3
+[2026/04/02 17:20:13] ppocr INFO:         scale : 0.75
+[2026/04/02 17:20:13] ppocr INFO:     Head : 
+[2026/04/02 17:20:13] ppocr INFO:         fix_nan : True
+[2026/04/02 17:20:13] ppocr INFO:         k : 50
+[2026/04/02 17:20:13] ppocr INFO:         name : DBHead
+[2026/04/02 17:20:13] ppocr INFO:     Neck : 
+[2026/04/02 17:20:13] ppocr INFO:         name : RSEFPN
+[2026/04/02 17:20:13] ppocr INFO:         out_channels : 96
+[2026/04/02 17:20:13] ppocr INFO:         shortcut : True
+[2026/04/02 17:20:13] ppocr INFO:     Transform : None
+[2026/04/02 17:20:13] ppocr INFO:     algorithm : DB
+[2026/04/02 17:20:13] ppocr INFO:     model_type : det
+[2026/04/02 17:20:13] ppocr INFO: Eval : 
+[2026/04/02 17:20:13] ppocr INFO:     dataset : 
+[2026/04/02 17:20:13] ppocr INFO:         data_dir : C:/leon/paddle/datasets/mthv2-paddleocr-dataset/guji_det
+[2026/04/02 17:20:13] ppocr INFO:         label_file_list : ['C:/leon/paddle/datasets/mthv2-paddleocr-dataset/guji_det/val_label.txt']
+[2026/04/02 17:20:13] ppocr INFO:         name : SimpleDataSet
+[2026/04/02 17:20:13] ppocr INFO:         transforms : 
+[2026/04/02 17:20:13] ppocr INFO:             DecodeImage : 
+[2026/04/02 17:20:13] ppocr INFO:                 channel_first : False
+[2026/04/02 17:20:13] ppocr INFO:                 img_mode : BGR
+[2026/04/02 17:20:13] ppocr INFO:             DetLabelEncode : None
+[2026/04/02 17:20:13] ppocr INFO:             DetResizeForTest : None
+[2026/04/02 17:20:13] ppocr INFO:             NormalizeImage : 
+[2026/04/02 17:20:13] ppocr INFO:                 mean : [0.485, 0.456, 0.406]
+[2026/04/02 17:20:13] ppocr INFO:                 order : hwc
+[2026/04/02 17:20:13] ppocr INFO:                 scale : 1./255.
+[2026/04/02 17:20:13] ppocr INFO:                 std : [0.229, 0.224, 0.225]
+[2026/04/02 17:20:13] ppocr INFO:             ToCHWImage : None
+[2026/04/02 17:20:13] ppocr INFO:             KeepKeys : 
+[2026/04/02 17:20:13] ppocr INFO:                 keep_keys : ['image', 'shape', 'polys', 'ignore_tags']
+[2026/04/02 17:20:13] ppocr INFO:     loader : 
+[2026/04/02 17:20:13] ppocr INFO:         batch_size_per_card : 1
+[2026/04/02 17:20:13] ppocr INFO:         drop_last : False
+[2026/04/02 17:20:13] ppocr INFO:         num_workers : 0
+[2026/04/02 17:20:13] ppocr INFO:         shuffle : False
+[2026/04/02 17:20:13] ppocr INFO: Global : 
+[2026/04/02 17:20:13] ppocr INFO:     cal_metric_during_train : False
+[2026/04/02 17:20:13] ppocr INFO:     checkpoints : None
+[2026/04/02 17:20:13] ppocr INFO:     d2s_train_image_shape : [3, 640, 640]
+[2026/04/02 17:20:13] ppocr INFO:     debug : False
+[2026/04/02 17:20:13] ppocr INFO:     distributed : False
+[2026/04/02 17:20:13] ppocr INFO:     epoch_num : 15
+[2026/04/02 17:20:13] ppocr INFO:     eval_batch_step : [0, 1500]
+[2026/04/02 17:20:13] ppocr INFO:     infer_img : doc/imgs_en/img_10.jpg
+[2026/04/02 17:20:13] ppocr INFO:     log_smooth_window : 20
+[2026/04/02 17:20:13] ppocr INFO:     model_name : PP-OCRv5_mobile_det
+[2026/04/02 17:20:13] ppocr INFO:     pretrained_model : https://paddleocr.bj.bcebos.com/pretrained/PPLCNetV3_x0_75_ocr_det.pdparams
+[2026/04/02 17:20:13] ppocr INFO:     print_batch_step : 100
+[2026/04/02 17:20:13] ppocr INFO:     save_epoch_step : 10
+[2026/04/02 17:20:13] ppocr INFO:     save_inference_dir : None
+[2026/04/02 17:20:13] ppocr INFO:     save_model_dir : ./output/guji_det_mobile_full
+[2026/04/02 17:20:13] ppocr INFO:     save_res_path : ./checkpoints/det_db/predicts_db.txt
+[2026/04/02 17:20:13] ppocr INFO:     use_gpu : True
+[2026/04/02 17:20:13] ppocr INFO:     use_visualdl : False
+[2026/04/02 17:20:13] ppocr INFO: Loss : 
+[2026/04/02 17:20:13] ppocr INFO:     alpha : 5
+[2026/04/02 17:20:13] ppocr INFO:     balance_loss : True
+[2026/04/02 17:20:13] ppocr INFO:     beta : 10
+[2026/04/02 17:20:13] ppocr INFO:     main_loss_type : DiceLoss
+[2026/04/02 17:20:13] ppocr INFO:     name : DBLoss
+[2026/04/02 17:20:13] ppocr INFO:     ohem_ratio : 3
+[2026/04/02 17:20:13] ppocr INFO: Metric : 
+[2026/04/02 17:20:13] ppocr INFO:     main_indicator : hmean
+[2026/04/02 17:20:13] ppocr INFO:     name : DetMetric
+[2026/04/02 17:20:13] ppocr INFO: Optimizer : 
+[2026/04/02 17:20:13] ppocr INFO:     beta1 : 0.9
+[2026/04/02 17:20:13] ppocr INFO:     beta2 : 0.999
+[2026/04/02 17:20:13] ppocr INFO:     lr : 
+[2026/04/02 17:20:13] ppocr INFO:         learning_rate : 5e-05
+[2026/04/02 17:20:13] ppocr INFO:         name : Cosine
+[2026/04/02 17:20:13] ppocr INFO:         warmup_epoch : 2
+[2026/04/02 17:20:13] ppocr INFO:     name : Adam
+[2026/04/02 17:20:13] ppocr INFO:     regularizer : 
+[2026/04/02 17:20:13] ppocr INFO:         factor : 5e-05
+[2026/04/02 17:20:13] ppocr INFO:         name : L2
+[2026/04/02 17:20:13] ppocr INFO: PostProcess : 
+[2026/04/02 17:20:13] ppocr INFO:     box_thresh : 0.6
+[2026/04/02 17:20:13] ppocr INFO:     max_candidates : 1000
+[2026/04/02 17:20:13] ppocr INFO:     name : DBPostProcess
+[2026/04/02 17:20:13] ppocr INFO:     thresh : 0.3
+[2026/04/02 17:20:13] ppocr INFO:     unclip_ratio : 1.5
+[2026/04/02 17:20:13] ppocr INFO: Train : 
+[2026/04/02 17:20:13] ppocr INFO:     dataset : 
+[2026/04/02 17:20:13] ppocr INFO:         data_dir : C:/leon/paddle/datasets/mthv2-paddleocr-dataset/guji_det
+[2026/04/02 17:20:13] ppocr INFO:         label_file_list : ['C:/leon/paddle/datasets/mthv2-paddleocr-dataset/guji_det/train_label.txt']
+[2026/04/02 17:20:13] ppocr INFO:         name : SimpleDataSet
+[2026/04/02 17:20:13] ppocr INFO:         ratio_list : [1.0]
+[2026/04/02 17:20:13] ppocr INFO:         transforms : 
+[2026/04/02 17:20:13] ppocr INFO:             DecodeImage : 
+[2026/04/02 17:20:13] ppocr INFO:                 channel_first : False
+[2026/04/02 17:20:13] ppocr INFO:                 img_mode : BGR
+[2026/04/02 17:20:13] ppocr INFO:             DetLabelEncode : None
+[2026/04/02 17:20:13] ppocr INFO:             CopyPaste : None
+[2026/04/02 17:20:13] ppocr INFO:             IaaAugment : 
+[2026/04/02 17:20:13] ppocr INFO:                 augmenter_args : 
+[2026/04/02 17:20:13] ppocr INFO:                     args : 
+[2026/04/02 17:20:13] ppocr INFO:                         p : 0.5
+[2026/04/02 17:20:13] ppocr INFO:                     type : Fliplr
+[2026/04/02 17:20:13] ppocr INFO:                     args : 
+[2026/04/02 17:20:13] ppocr INFO:                         rotate : [-10, 10]
+[2026/04/02 17:20:13] ppocr INFO:                     type : Affine
+[2026/04/02 17:20:13] ppocr INFO:                     args : 
+[2026/04/02 17:20:13] ppocr INFO:                         size : [0.5, 3]
+[2026/04/02 17:20:13] ppocr INFO:                     type : Resize
+[2026/04/02 17:20:13] ppocr INFO:             EastRandomCropData : 
+[2026/04/02 17:20:13] ppocr INFO:                 keep_ratio : True
+[2026/04/02 17:20:13] ppocr INFO:                 max_tries : 50
+[2026/04/02 17:20:13] ppocr INFO:                 size : [640, 640]
+[2026/04/02 17:20:13] ppocr INFO:             MakeBorderMap : 
+[2026/04/02 17:20:13] ppocr INFO:                 shrink_ratio : 0.4
+[2026/04/02 17:20:13] ppocr INFO:                 thresh_max : 0.7
+[2026/04/02 17:20:13] ppocr INFO:                 thresh_min : 0.3
+[2026/04/02 17:20:13] ppocr INFO:                 total_epoch : 500
+[2026/04/02 17:20:13] ppocr INFO:             MakeShrinkMap : 
+[2026/04/02 17:20:13] ppocr INFO:                 min_text_size : 8
+[2026/04/02 17:20:13] ppocr INFO:                 shrink_ratio : 0.4
+[2026/04/02 17:20:13] ppocr INFO:                 total_epoch : 500
+[2026/04/02 17:20:13] ppocr INFO:             NormalizeImage : 
+[2026/04/02 17:20:13] ppocr INFO:                 mean : [0.485, 0.456, 0.406]
+[2026/04/02 17:20:13] ppocr INFO:                 order : hwc
+[2026/04/02 17:20:13] ppocr INFO:                 scale : 1./255.
+[2026/04/02 17:20:13] ppocr INFO:                 std : [0.229, 0.224, 0.225]
+[2026/04/02 17:20:13] ppocr INFO:             ToCHWImage : None
+[2026/04/02 17:20:13] ppocr INFO:             KeepKeys : 
+[2026/04/02 17:20:13] ppocr INFO:                 keep_keys : ['image', 'threshold_map', 'threshold_mask', 'shrink_map', 'shrink_mask']
+[2026/04/02 17:20:13] ppocr INFO:     loader : 
+[2026/04/02 17:20:13] ppocr INFO:         batch_size_per_card : 4
+[2026/04/02 17:20:13] ppocr INFO:         drop_last : False
+[2026/04/02 17:20:13] ppocr INFO:         num_workers : 0
+[2026/04/02 17:20:13] ppocr INFO:         shuffle : True
+[2026/04/02 17:20:13] ppocr INFO: profiler_options : None
+[2026/04/02 17:20:13] ppocr INFO: train with paddle 3.2.0 and device Place(gpu:0)
+[2026/04/02 17:20:13] ppocr INFO: Initialize indexes of datasets:['C:/leon/paddle/datasets/mthv2-paddleocr-dataset/guji_det/train_label.txt']
+[2026/04/02 17:22:06] ppocr INFO: Architecture : 
+[2026/04/02 17:22:06] ppocr INFO:     Backbone : 
+[2026/04/02 17:22:06] ppocr INFO:         det : True
+[2026/04/02 17:22:06] ppocr INFO:         name : PPLCNetV3
+[2026/04/02 17:22:06] ppocr INFO:         scale : 0.75
+[2026/04/02 17:22:06] ppocr INFO:     Head : 
+[2026/04/02 17:22:06] ppocr INFO:         fix_nan : True
+[2026/04/02 17:22:06] ppocr INFO:         k : 50
+[2026/04/02 17:22:06] ppocr INFO:         name : DBHead
+[2026/04/02 17:22:06] ppocr INFO:     Neck : 
+[2026/04/02 17:22:06] ppocr INFO:         name : RSEFPN
+[2026/04/02 17:22:06] ppocr INFO:         out_channels : 96
+[2026/04/02 17:22:06] ppocr INFO:         shortcut : True
+[2026/04/02 17:22:06] ppocr INFO:     Transform : None
+[2026/04/02 17:22:06] ppocr INFO:     algorithm : DB
+[2026/04/02 17:22:06] ppocr INFO:     model_type : det
+[2026/04/02 17:22:06] ppocr INFO: Eval : 
+[2026/04/02 17:22:06] ppocr INFO:     dataset : 
+[2026/04/02 17:22:06] ppocr INFO:         data_dir : C:/leo/paddle/datasets/mthv2-paddleocr-dataset/guji_det
+[2026/04/02 17:22:06] ppocr INFO:         label_file_list : ['C:/leo/paddle/datasets/mthv2-paddleocr-dataset/guji_det/val_label.txt']
+[2026/04/02 17:22:06] ppocr INFO:         name : SimpleDataSet
+[2026/04/02 17:22:06] ppocr INFO:         transforms : 
+[2026/04/02 17:22:06] ppocr INFO:             DecodeImage : 
+[2026/04/02 17:22:06] ppocr INFO:                 channel_first : False
+[2026/04/02 17:22:06] ppocr INFO:                 img_mode : BGR
+[2026/04/02 17:22:06] ppocr INFO:             DetLabelEncode : None
+[2026/04/02 17:22:06] ppocr INFO:             DetResizeForTest : None
+[2026/04/02 17:22:06] ppocr INFO:             NormalizeImage : 
+[2026/04/02 17:22:06] ppocr INFO:                 mean : [0.485, 0.456, 0.406]
+[2026/04/02 17:22:06] ppocr INFO:                 order : hwc
+[2026/04/02 17:22:06] ppocr INFO:                 scale : 1./255.
+[2026/04/02 17:22:06] ppocr INFO:                 std : [0.229, 0.224, 0.225]
+[2026/04/02 17:22:06] ppocr INFO:             ToCHWImage : None
+[2026/04/02 17:22:06] ppocr INFO:             KeepKeys : 
+[2026/04/02 17:22:06] ppocr INFO:                 keep_keys : ['image', 'shape', 'polys', 'ignore_tags']
+[2026/04/02 17:22:06] ppocr INFO:     loader : 
+[2026/04/02 17:22:06] ppocr INFO:         batch_size_per_card : 1
+[2026/04/02 17:22:06] ppocr INFO:         drop_last : False
+[2026/04/02 17:22:06] ppocr INFO:         num_workers : 0
+[2026/04/02 17:22:06] ppocr INFO:         shuffle : False
+[2026/04/02 17:22:06] ppocr INFO: Global : 
+[2026/04/02 17:22:06] ppocr INFO:     cal_metric_during_train : False
+[2026/04/02 17:22:06] ppocr INFO:     checkpoints : None
+[2026/04/02 17:22:06] ppocr INFO:     d2s_train_image_shape : [3, 640, 640]
+[2026/04/02 17:22:06] ppocr INFO:     debug : False
+[2026/04/02 17:22:06] ppocr INFO:     distributed : False
+[2026/04/02 17:22:06] ppocr INFO:     epoch_num : 15
+[2026/04/02 17:22:06] ppocr INFO:     eval_batch_step : [0, 1500]
+[2026/04/02 17:22:06] ppocr INFO:     infer_img : doc/imgs_en/img_10.jpg
+[2026/04/02 17:22:06] ppocr INFO:     log_smooth_window : 20
+[2026/04/02 17:22:06] ppocr INFO:     model_name : PP-OCRv5_mobile_det
+[2026/04/02 17:22:06] ppocr INFO:     pretrained_model : https://paddleocr.bj.bcebos.com/pretrained/PPLCNetV3_x0_75_ocr_det.pdparams
+[2026/04/02 17:22:06] ppocr INFO:     print_batch_step : 100
+[2026/04/02 17:22:06] ppocr INFO:     save_epoch_step : 10
+[2026/04/02 17:22:06] ppocr INFO:     save_inference_dir : None
+[2026/04/02 17:22:06] ppocr INFO:     save_model_dir : ./output/guji_det_mobile_full
+[2026/04/02 17:22:06] ppocr INFO:     save_res_path : ./checkpoints/det_db/predicts_db.txt
+[2026/04/02 17:22:06] ppocr INFO:     use_gpu : True
+[2026/04/02 17:22:06] ppocr INFO:     use_visualdl : False
+[2026/04/02 17:22:06] ppocr INFO: Loss : 
+[2026/04/02 17:22:06] ppocr INFO:     alpha : 5
+[2026/04/02 17:22:06] ppocr INFO:     balance_loss : True
+[2026/04/02 17:22:06] ppocr INFO:     beta : 10
+[2026/04/02 17:22:06] ppocr INFO:     main_loss_type : DiceLoss
+[2026/04/02 17:22:06] ppocr INFO:     name : DBLoss
+[2026/04/02 17:22:06] ppocr INFO:     ohem_ratio : 3
+[2026/04/02 17:22:06] ppocr INFO: Metric : 
+[2026/04/02 17:22:06] ppocr INFO:     main_indicator : hmean
+[2026/04/02 17:22:06] ppocr INFO:     name : DetMetric
+[2026/04/02 17:22:06] ppocr INFO: Optimizer : 
+[2026/04/02 17:22:06] ppocr INFO:     beta1 : 0.9
+[2026/04/02 17:22:06] ppocr INFO:     beta2 : 0.999
+[2026/04/02 17:22:06] ppocr INFO:     lr : 
+[2026/04/02 17:22:06] ppocr INFO:         learning_rate : 5e-05
+[2026/04/02 17:22:06] ppocr INFO:         name : Cosine
+[2026/04/02 17:22:06] ppocr INFO:         warmup_epoch : 2
+[2026/04/02 17:22:06] ppocr INFO:     name : Adam
+[2026/04/02 17:22:06] ppocr INFO:     regularizer : 
+[2026/04/02 17:22:06] ppocr INFO:         factor : 5e-05
+[2026/04/02 17:22:06] ppocr INFO:         name : L2
+[2026/04/02 17:22:06] ppocr INFO: PostProcess : 
+[2026/04/02 17:22:06] ppocr INFO:     box_thresh : 0.6
+[2026/04/02 17:22:06] ppocr INFO:     max_candidates : 1000
+[2026/04/02 17:22:06] ppocr INFO:     name : DBPostProcess
+[2026/04/02 17:22:06] ppocr INFO:     thresh : 0.3
+[2026/04/02 17:22:06] ppocr INFO:     unclip_ratio : 1.5
+[2026/04/02 17:22:06] ppocr INFO: Train : 
+[2026/04/02 17:22:06] ppocr INFO:     dataset : 
+[2026/04/02 17:22:06] ppocr INFO:         data_dir : C:/leo/paddle/datasets/mthv2-paddleocr-dataset/guji_det
+[2026/04/02 17:22:06] ppocr INFO:         label_file_list : ['C:/leo/paddle/datasets/mthv2-paddleocr-dataset/guji_det/train_label.txt']
+[2026/04/02 17:22:06] ppocr INFO:         name : SimpleDataSet
+[2026/04/02 17:22:06] ppocr INFO:         ratio_list : [1.0]
+[2026/04/02 17:22:06] ppocr INFO:         transforms : 
+[2026/04/02 17:22:06] ppocr INFO:             DecodeImage : 
+[2026/04/02 17:22:06] ppocr INFO:                 channel_first : False
+[2026/04/02 17:22:06] ppocr INFO:                 img_mode : BGR
+[2026/04/02 17:22:06] ppocr INFO:             DetLabelEncode : None
+[2026/04/02 17:22:06] ppocr INFO:             CopyPaste : None
+[2026/04/02 17:22:06] ppocr INFO:             IaaAugment : 
+[2026/04/02 17:22:06] ppocr INFO:                 augmenter_args : 
+[2026/04/02 17:22:06] ppocr INFO:                     args : 
+[2026/04/02 17:22:06] ppocr INFO:                         p : 0.5
+[2026/04/02 17:22:06] ppocr INFO:                     type : Fliplr
+[2026/04/02 17:22:06] ppocr INFO:                     args : 
+[2026/04/02 17:22:06] ppocr INFO:                         rotate : [-10, 10]
+[2026/04/02 17:22:06] ppocr INFO:                     type : Affine
+[2026/04/02 17:22:06] ppocr INFO:                     args : 
+[2026/04/02 17:22:06] ppocr INFO:                         size : [0.5, 3]
+[2026/04/02 17:22:06] ppocr INFO:                     type : Resize
+[2026/04/02 17:22:06] ppocr INFO:             EastRandomCropData : 
+[2026/04/02 17:22:06] ppocr INFO:                 keep_ratio : True
+[2026/04/02 17:22:06] ppocr INFO:                 max_tries : 50
+[2026/04/02 17:22:06] ppocr INFO:                 size : [640, 640]
+[2026/04/02 17:22:06] ppocr INFO:             MakeBorderMap : 
+[2026/04/02 17:22:06] ppocr INFO:                 shrink_ratio : 0.4
+[2026/04/02 17:22:06] ppocr INFO:                 thresh_max : 0.7
+[2026/04/02 17:22:06] ppocr INFO:                 thresh_min : 0.3
+[2026/04/02 17:22:06] ppocr INFO:                 total_epoch : 500
+[2026/04/02 17:22:06] ppocr INFO:             MakeShrinkMap : 
+[2026/04/02 17:22:06] ppocr INFO:                 min_text_size : 8
+[2026/04/02 17:22:06] ppocr INFO:                 shrink_ratio : 0.4
+[2026/04/02 17:22:06] ppocr INFO:                 total_epoch : 500
+[2026/04/02 17:22:06] ppocr INFO:             NormalizeImage : 
+[2026/04/02 17:22:06] ppocr INFO:                 mean : [0.485, 0.456, 0.406]
+[2026/04/02 17:22:06] ppocr INFO:                 order : hwc
+[2026/04/02 17:22:06] ppocr INFO:                 scale : 1./255.
+[2026/04/02 17:22:06] ppocr INFO:                 std : [0.229, 0.224, 0.225]
+[2026/04/02 17:22:06] ppocr INFO:             ToCHWImage : None
+[2026/04/02 17:22:06] ppocr INFO:             KeepKeys : 
+[2026/04/02 17:22:06] ppocr INFO:                 keep_keys : ['image', 'threshold_map', 'threshold_mask', 'shrink_map', 'shrink_mask']
+[2026/04/02 17:22:06] ppocr INFO:     loader : 
+[2026/04/02 17:22:06] ppocr INFO:         batch_size_per_card : 4
+[2026/04/02 17:22:06] ppocr INFO:         drop_last : False
+[2026/04/02 17:22:06] ppocr INFO:         num_workers : 0
+[2026/04/02 17:22:06] ppocr INFO:         shuffle : True
+[2026/04/02 17:22:06] ppocr INFO: profiler_options : None
+[2026/04/02 17:22:06] ppocr INFO: train with paddle 3.2.0 and device Place(gpu:0)
+[2026/04/02 17:22:06] ppocr INFO: Initialize indexes of datasets:['C:/leo/paddle/datasets/mthv2-paddleocr-dataset/guji_det/train_label.txt']
+[2026/04/02 17:22:06] ppocr INFO: Initialize indexes of datasets:['C:/leo/paddle/datasets/mthv2-paddleocr-dataset/guji_det/val_label.txt']
+[2026/04/02 17:22:06] ppocr INFO: train dataloader has 640 iters
+[2026/04/02 17:22:06] ppocr INFO: valid dataloader has 320 iters
+[2026/04/02 17:22:06] ppocr INFO: Path C:\Users\lixin/.paddleocr/models\PPLCNetV3_x0_75_ocr_det.pdparams already exists. Skipping...
+[2026/04/02 17:22:06] ppocr WARNING: The pretrained params backbone.last_conv.weight not in model
+[2026/04/02 17:22:06] ppocr WARNING: The pretrained params backbone.act.lab.scale not in model
+[2026/04/02 17:22:06] ppocr WARNING: The pretrained params backbone.act.lab.bias not in model
+[2026/04/02 17:22:06] ppocr WARNING: The pretrained params backbone.fc.weight not in model
+[2026/04/02 17:22:06] ppocr WARNING: The pretrained params backbone.fc.bias not in model
+[2026/04/02 17:22:06] ppocr INFO: load pretrain successful from C:\Users\lixin/.paddleocr/models\PPLCNetV3_x0_75_ocr_det
+[2026/04/02 17:22:06] ppocr INFO: During the training process, after the 0th iteration, an evaluation is run every 1500 iterations
+[2026/04/02 17:23:19] ppocr INFO: epoch: [1/15], global_step: 100, lr: 0.000003, loss: 8.120440, loss_shrink_maps: 4.301660, loss_threshold_maps: 2.943410, loss_binary_maps: 0.878291, loss_cbn: 0.000000, avg_reader_cost: 0.60440 s, avg_batch_cost: 0.73229 s, avg_samples: 4.0, ips: 5.46234 samples/s, eta: 1:55:56, max_mem_reserved: 2974 MB, max_mem_allocated: 2691 MB
+[2026/04/02 17:24:56] ppocr INFO: epoch: [1/15], global_step: 200, lr: 0.000007, loss: 7.431112, loss_shrink_maps: 4.280765, loss_threshold_maps: 2.286375, loss_binary_maps: 0.862382, loss_cbn: 0.000000, avg_reader_cost: 0.55174 s, avg_batch_cost: 0.67513 s, avg_samples: 4.0, ips: 5.92479 samples/s, eta: 1:50:14, max_mem_reserved: 2974 MB, max_mem_allocated: 2691 MB
+[2026/04/02 17:33:16] ppocr INFO: epoch: [1/15], global_step: 300, lr: 0.000011, loss: 6.625111, loss_shrink_maps: 4.223194, loss_threshold_maps: 1.585833, loss_binary_maps: 0.841379, loss_cbn: 0.000000, avg_reader_cost: 4.87616 s, avg_batch_cost: 4.99790 s, avg_samples: 4.0, ips: 0.80034 samples/s, eta: 5:30:56, max_mem_reserved: 2974 MB, max_mem_allocated: 2691 MB
+[2026/04/02 17:35:08] ppocr INFO: epoch: [1/15], global_step: 400, lr: 0.000015, loss: 6.339312, loss_shrink_maps: 4.179258, loss_threshold_maps: 1.343880, loss_binary_maps: 0.835550, loss_cbn: 0.000000, avg_reader_cost: 0.90092 s, avg_batch_cost: 1.09329 s, avg_samples: 4.0, ips: 3.65867 samples/s, eta: 4:47:26, max_mem_reserved: 2974 MB, max_mem_allocated: 2691 MB
+[2026/04/02 17:37:08] ppocr INFO: epoch: [1/15], global_step: 500, lr: 0.000019, loss: 6.028164, loss_shrink_maps: 3.980940, loss_threshold_maps: 1.256787, loss_binary_maps: 0.791067, loss_cbn: 0.000000, avg_reader_cost: 0.98712 s, avg_batch_cost: 1.19320 s, avg_samples: 4.0, ips: 3.35233 samples/s, eta: 4:23:39, max_mem_reserved: 2974 MB, max_mem_allocated: 2691 MB
+[2026/04/02 17:39:06] ppocr INFO: epoch: [1/15], global_step: 600, lr: 0.000023, loss: 5.806306, loss_shrink_maps: 3.840468, loss_threshold_maps: 1.223907, loss_binary_maps: 0.743084, loss_cbn: 0.000000, avg_reader_cost: 0.97533 s, avg_batch_cost: 1.17891 s, avg_samples: 4.0, ips: 3.39296 samples/s, eta: 4:06:46, max_mem_reserved: 2974 MB, max_mem_allocated: 2691 MB
+[2026/04/02 17:39:52] ppocr INFO: save model in ./output/guji_det_mobile_full\latest
+[2026/04/02 17:41:05] ppocr INFO: epoch: [2/15], global_step: 700, lr: 0.000027, loss: 5.775308, loss_shrink_maps: 3.844027, loss_threshold_maps: 1.206953, loss_binary_maps: 0.717641, loss_cbn: 0.000000, avg_reader_cost: 1.00163 s, avg_batch_cost: 1.19639 s, avg_samples: 4.0, ips: 3.34339 samples/s, eta: 3:54:29, max_mem_reserved: 2974 MB, max_mem_allocated: 2691 MB
+[2026/04/02 17:43:04] ppocr INFO: epoch: [2/15], global_step: 800, lr: 0.000031, loss: 5.537813, loss_shrink_maps: 3.683385, loss_threshold_maps: 1.196373, loss_binary_maps: 0.668328, loss_cbn: 0.000000, avg_reader_cost: 0.98690 s, avg_batch_cost: 1.19130 s, avg_samples: 4.0, ips: 3.35767 samples/s, eta: 3:44:42, max_mem_reserved: 2974 MB, max_mem_allocated: 2691 MB
+[2026/04/02 17:45:05] ppocr INFO: epoch: [2/15], global_step: 900, lr: 0.000035, loss: 5.372888, loss_shrink_maps: 3.617517, loss_threshold_maps: 1.149362, loss_binary_maps: 0.637786, loss_cbn: 0.000000, avg_reader_cost: 1.00356 s, avg_batch_cost: 1.20094 s, avg_samples: 4.0, ips: 3.33073 samples/s, eta: 3:36:49, max_mem_reserved: 2974 MB, max_mem_allocated: 2691 MB
+[2026/04/02 17:47:05] ppocr INFO: epoch: [2/15], global_step: 1000, lr: 0.000039, loss: 5.122405, loss_shrink_maps: 3.522514, loss_threshold_maps: 1.026404, loss_binary_maps: 0.591057, loss_cbn: 0.000000, avg_reader_cost: 1.00304 s, avg_batch_cost: 1.20469 s, avg_samples: 4.0, ips: 3.32036 samples/s, eta: 3:30:09, max_mem_reserved: 2974 MB, max_mem_allocated: 2691 MB
+[2026/04/02 17:49:08] ppocr INFO: epoch: [2/15], global_step: 1100, lr: 0.000043, loss: 4.873502, loss_shrink_maps: 3.432818, loss_threshold_maps: 0.865984, loss_binary_maps: 0.573871, loss_cbn: 0.000000, avg_reader_cost: 1.02955 s, avg_batch_cost: 1.23249 s, avg_samples: 4.0, ips: 3.24546 samples/s, eta: 3:24:42, max_mem_reserved: 2974 MB, max_mem_allocated: 2691 MB
+[2026/04/02 17:51:04] ppocr INFO: epoch: [2/15], global_step: 1200, lr: 0.000046, loss: 4.647809, loss_shrink_maps: 3.389026, loss_threshold_maps: 0.741389, loss_binary_maps: 0.540122, loss_cbn: 0.000000, avg_reader_cost: 0.95171 s, avg_batch_cost: 1.15409 s, avg_samples: 4.0, ips: 3.46595 samples/s, eta: 3:18:54, max_mem_reserved: 2974 MB, max_mem_allocated: 2691 MB
+[2026/04/02 17:52:37] ppocr INFO: save model in ./output/guji_det_mobile_full\latest
+[2026/04/02 17:53:02] ppocr INFO: epoch: [3/15], global_step: 1300, lr: 0.000050, loss: 4.528398, loss_shrink_maps: 3.338198, loss_threshold_maps: 0.689179, loss_binary_maps: 0.525113, loss_cbn: 0.000000, avg_reader_cost: 0.97979 s, avg_batch_cost: 1.17906 s, avg_samples: 4.0, ips: 3.39253 samples/s, eta: 3:13:56, max_mem_reserved: 2974 MB, max_mem_allocated: 2691 MB
+[2026/04/02 17:55:00] ppocr INFO: epoch: [3/15], global_step: 1400, lr: 0.000050, loss: 4.403703, loss_shrink_maps: 3.250699, loss_threshold_maps: 0.661979, loss_binary_maps: 0.500225, loss_cbn: 0.000000, avg_reader_cost: 0.97691 s, avg_batch_cost: 1.18289 s, avg_samples: 4.0, ips: 3.38154 samples/s, eta: 3:09:27, max_mem_reserved: 2974 MB, max_mem_allocated: 2691 MB
+[2026/04/02 17:56:56] ppocr INFO: epoch: [3/15], global_step: 1500, lr: 0.000050, loss: 4.187895, loss_shrink_maps: 3.081645, loss_threshold_maps: 0.614290, loss_binary_maps: 0.479187, loss_cbn: 0.000000, avg_reader_cost: 0.95937 s, avg_batch_cost: 1.15995 s, avg_samples: 4.0, ips: 3.44843 samples/s, eta: 3:05:06, max_mem_reserved: 2974 MB, max_mem_allocated: 2691 MB
+[2026/04/02 18:04:32] ppocr INFO: cur metric, precision: 0.0, recall: 0.0, hmean: 0, fps: 1.552786969505139
+[2026/04/02 18:04:32] ppocr INFO: save best model is to ./output/guji_det_mobile_full\best_accuracy
+[2026/04/02 18:04:32] ppocr INFO: best metric, hmean: 0, is_float16: False, precision: 0.0, recall: 0.0, fps: 1.552786969505139, best_epoch: 3
+[2026/04/02 18:06:54] ppocr INFO: epoch: [3/15], global_step: 1600, lr: 0.000050, loss: 4.126276, loss_shrink_maps: 3.056636, loss_threshold_maps: 0.597911, loss_binary_maps: 0.473686, loss_cbn: 0.000000, avg_reader_cost: 1.14046 s, avg_batch_cost: 1.41967 s, avg_samples: 4.0, ips: 2.81756 samples/s, eta: 3:03:13, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 18:09:25] ppocr INFO: epoch: [3/15], global_step: 1700, lr: 0.000050, loss: 4.048194, loss_shrink_maps: 2.961028, loss_threshold_maps: 0.592784, loss_binary_maps: 0.457088, loss_cbn: 0.000000, avg_reader_cost: 1.21572 s, avg_batch_cost: 1.50771 s, avg_samples: 4.0, ips: 2.65303 samples/s, eta: 3:01:57, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 18:11:51] ppocr INFO: epoch: [3/15], global_step: 1800, lr: 0.000050, loss: 4.028710, loss_shrink_maps: 2.996938, loss_threshold_maps: 0.583077, loss_binary_maps: 0.465561, loss_cbn: 0.000000, avg_reader_cost: 1.17613 s, avg_batch_cost: 1.46090 s, avg_samples: 4.0, ips: 2.73804 samples/s, eta: 3:00:13, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 18:14:16] ppocr INFO: epoch: [3/15], global_step: 1900, lr: 0.000050, loss: 4.090659, loss_shrink_maps: 3.010099, loss_threshold_maps: 0.606582, loss_binary_maps: 0.468856, loss_cbn: 0.000000, avg_reader_cost: 1.17697 s, avg_batch_cost: 1.44836 s, avg_samples: 4.0, ips: 2.76175 samples/s, eta: 2:58:19, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 18:14:36] ppocr INFO: save model in ./output/guji_det_mobile_full\latest
+[2026/04/02 18:15:56] ppocr INFO: epoch: [4/15], global_step: 2000, lr: 0.000049, loss: 3.799431, loss_shrink_maps: 2.820839, loss_threshold_maps: 0.556728, loss_binary_maps: 0.438170, loss_cbn: 0.000000, avg_reader_cost: 0.81800 s, avg_batch_cost: 0.99377 s, avg_samples: 4.0, ips: 4.02506 samples/s, eta: 2:53:29, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 18:17:45] ppocr INFO: epoch: [4/15], global_step: 2100, lr: 0.000049, loss: 3.876021, loss_shrink_maps: 2.881042, loss_threshold_maps: 0.557511, loss_binary_maps: 0.437980, loss_cbn: 0.000000, avg_reader_cost: 0.91683 s, avg_batch_cost: 1.09695 s, avg_samples: 4.0, ips: 3.64648 samples/s, eta: 2:49:34, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 18:19:16] ppocr INFO: epoch: [4/15], global_step: 2200, lr: 0.000049, loss: 3.789664, loss_shrink_maps: 2.801909, loss_threshold_maps: 0.533921, loss_binary_maps: 0.435295, loss_cbn: 0.000000, avg_reader_cost: 0.73752 s, avg_batch_cost: 0.90604 s, avg_samples: 4.0, ips: 4.41479 samples/s, eta: 2:44:47, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 18:28:58] ppocr INFO: epoch: [4/15], global_step: 2300, lr: 0.000049, loss: 3.640055, loss_shrink_maps: 2.685563, loss_threshold_maps: 0.542293, loss_binary_maps: 0.415425, loss_cbn: 0.000000, avg_reader_cost: 0.78435 s, avg_batch_cost: 0.97854 s, avg_samples: 4.0, ips: 4.08774 samples/s, eta: 2:40:39, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 18:30:59] ppocr INFO: epoch: [4/15], global_step: 2400, lr: 0.000048, loss: 3.653779, loss_shrink_maps: 2.753523, loss_threshold_maps: 0.507969, loss_binary_maps: 0.412253, loss_cbn: 0.000000, avg_reader_cost: 0.99968 s, avg_batch_cost: 1.21276 s, avg_samples: 4.0, ips: 3.29826 samples/s, eta: 2:37:55, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 18:33:31] ppocr INFO: epoch: [4/15], global_step: 2500, lr: 0.000048, loss: 3.650067, loss_shrink_maps: 2.719483, loss_threshold_maps: 0.516056, loss_binary_maps: 0.423952, loss_cbn: 0.000000, avg_reader_cost: 1.27002 s, avg_batch_cost: 1.51204 s, avg_samples: 4.0, ips: 2.64544 samples/s, eta: 2:36:39, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 18:34:54] ppocr INFO: save model in ./output/guji_det_mobile_full\latest
+[2026/04/02 18:35:56] ppocr INFO: epoch: [5/15], global_step: 2600, lr: 0.000048, loss: 3.903247, loss_shrink_maps: 2.959591, loss_threshold_maps: 0.499991, loss_binary_maps: 0.433785, loss_cbn: 0.000000, avg_reader_cost: 1.22739 s, avg_batch_cost: 1.45795 s, avg_samples: 4.0, ips: 2.74358 samples/s, eta: 2:35:01, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 18:38:21] ppocr INFO: epoch: [5/15], global_step: 2700, lr: 0.000047, loss: 3.668629, loss_shrink_maps: 2.711156, loss_threshold_maps: 0.520986, loss_binary_maps: 0.419709, loss_cbn: 0.000000, avg_reader_cost: 1.20535 s, avg_batch_cost: 1.44230 s, avg_samples: 4.0, ips: 2.77334 samples/s, eta: 2:33:17, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 18:40:40] ppocr INFO: epoch: [5/15], global_step: 2800, lr: 0.000047, loss: 3.465746, loss_shrink_maps: 2.563495, loss_threshold_maps: 0.468649, loss_binary_maps: 0.396012, loss_cbn: 0.000000, avg_reader_cost: 1.09014 s, avg_batch_cost: 1.39257 s, avg_samples: 4.0, ips: 2.87239 samples/s, eta: 2:31:18, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 18:43:11] ppocr INFO: epoch: [5/15], global_step: 2900, lr: 0.000047, loss: 3.278140, loss_shrink_maps: 2.432557, loss_threshold_maps: 0.465382, loss_binary_maps: 0.388120, loss_cbn: 0.000000, avg_reader_cost: 0.88545 s, avg_batch_cost: 1.50098 s, avg_samples: 4.0, ips: 2.66492 samples/s, eta: 2:29:42, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 18:45:33] ppocr INFO: epoch: [5/15], global_step: 3000, lr: 0.000046, loss: 3.305739, loss_shrink_maps: 2.452204, loss_threshold_maps: 0.477341, loss_binary_maps: 0.377978, loss_cbn: 0.000000, avg_reader_cost: 0.34175 s, avg_batch_cost: 1.42029 s, avg_samples: 4.0, ips: 2.81633 samples/s, eta: 2:27:45, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 18:53:24] ppocr INFO: cur metric, precision: 0.0, recall: 0.0, hmean: 0, fps: 1.2097854260015202
+[2026/04/02 18:53:24] ppocr INFO: save best model is to ./output/guji_det_mobile_full\best_accuracy
+[2026/04/02 18:53:24] ppocr INFO: best metric, hmean: 0, is_float16: False, precision: 0.0, recall: 0.0, fps: 1.2097854260015202, best_epoch: 5
+[2026/04/02 18:55:56] ppocr INFO: epoch: [5/15], global_step: 3100, lr: 0.000046, loss: 3.290312, loss_shrink_maps: 2.453636, loss_threshold_maps: 0.478771, loss_binary_maps: 0.379106, loss_cbn: 0.000000, avg_reader_cost: 1.26092 s, avg_batch_cost: 1.52203 s, avg_samples: 4.0, ips: 2.62807 samples/s, eta: 2:26:08, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 18:58:31] ppocr INFO: save model in ./output/guji_det_mobile_full\latest
+[2026/04/02 18:58:38] ppocr INFO: epoch: [6/15], global_step: 3200, lr: 0.000045, loss: 3.178526, loss_shrink_maps: 2.385048, loss_threshold_maps: 0.448507, loss_binary_maps: 0.367992, loss_cbn: 0.000000, avg_reader_cost: 1.37857 s, avg_batch_cost: 1.61770 s, avg_samples: 4.0, ips: 2.47264 samples/s, eta: 2:24:45, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:01:14] ppocr INFO: epoch: [6/15], global_step: 3300, lr: 0.000045, loss: 3.323586, loss_shrink_maps: 2.434875, loss_threshold_maps: 0.466417, loss_binary_maps: 0.364563, loss_cbn: 0.000000, avg_reader_cost: 1.30317 s, avg_batch_cost: 1.55484 s, avg_samples: 4.0, ips: 2.57261 samples/s, eta: 2:23:07, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:03:51] ppocr INFO: epoch: [6/15], global_step: 3400, lr: 0.000044, loss: 2.990878, loss_shrink_maps: 2.191733, loss_threshold_maps: 0.448493, loss_binary_maps: 0.344028, loss_cbn: 0.000000, avg_reader_cost: 1.30445 s, avg_batch_cost: 1.57343 s, avg_samples: 4.0, ips: 2.54221 samples/s, eta: 2:21:29, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:06:24] ppocr INFO: epoch: [6/15], global_step: 3500, lr: 0.000044, loss: 3.146822, loss_shrink_maps: 2.317661, loss_threshold_maps: 0.468278, loss_binary_maps: 0.354316, loss_cbn: 0.000000, avg_reader_cost: 1.26228 s, avg_batch_cost: 1.52787 s, avg_samples: 4.0, ips: 2.61802 samples/s, eta: 2:19:39, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:09:09] ppocr INFO: epoch: [6/15], global_step: 3600, lr: 0.000043, loss: 3.182275, loss_shrink_maps: 2.348345, loss_threshold_maps: 0.477361, loss_binary_maps: 0.359732, loss_cbn: 0.000000, avg_reader_cost: 1.39376 s, avg_batch_cost: 1.64436 s, avg_samples: 4.0, ips: 2.43256 samples/s, eta: 2:18:07, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:11:43] ppocr INFO: epoch: [6/15], global_step: 3700, lr: 0.000043, loss: 2.989578, loss_shrink_maps: 2.191319, loss_threshold_maps: 0.426699, loss_binary_maps: 0.353521, loss_cbn: 0.000000, avg_reader_cost: 1.28754 s, avg_batch_cost: 1.53902 s, avg_samples: 4.0, ips: 2.59905 samples/s, eta: 2:16:13, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:14:17] ppocr INFO: epoch: [6/15], global_step: 3800, lr: 0.000042, loss: 2.984990, loss_shrink_maps: 2.205364, loss_threshold_maps: 0.436270, loss_binary_maps: 0.348941, loss_cbn: 0.000000, avg_reader_cost: 1.25846 s, avg_batch_cost: 1.54250 s, avg_samples: 4.0, ips: 2.59320 samples/s, eta: 2:14:18, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:15:16] ppocr INFO: save model in ./output/guji_det_mobile_full\latest
+[2026/04/02 19:17:00] ppocr INFO: epoch: [7/15], global_step: 3900, lr: 0.000041, loss: 3.296525, loss_shrink_maps: 2.407571, loss_threshold_maps: 0.456502, loss_binary_maps: 0.373699, loss_cbn: 0.000000, avg_reader_cost: 1.38454 s, avg_batch_cost: 1.63114 s, avg_samples: 4.0, ips: 2.45227 samples/s, eta: 2:12:33, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:19:36] ppocr INFO: epoch: [7/15], global_step: 4000, lr: 0.000041, loss: 3.098564, loss_shrink_maps: 2.271348, loss_threshold_maps: 0.429559, loss_binary_maps: 0.348131, loss_cbn: 0.000000, avg_reader_cost: 1.31072 s, avg_batch_cost: 1.56143 s, avg_samples: 4.0, ips: 2.56176 samples/s, eta: 2:10:36, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:22:10] ppocr INFO: epoch: [7/15], global_step: 4100, lr: 0.000040, loss: 2.860130, loss_shrink_maps: 2.065972, loss_threshold_maps: 0.440585, loss_binary_maps: 0.338278, loss_cbn: 0.000000, avg_reader_cost: 1.27870 s, avg_batch_cost: 1.53803 s, avg_samples: 4.0, ips: 2.60073 samples/s, eta: 2:08:35, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:24:53] ppocr INFO: epoch: [7/15], global_step: 4200, lr: 0.000039, loss: 2.976457, loss_shrink_maps: 2.173802, loss_threshold_maps: 0.449509, loss_binary_maps: 0.341116, loss_cbn: 0.000000, avg_reader_cost: 1.38609 s, avg_batch_cost: 1.62434 s, avg_samples: 4.0, ips: 2.46253 samples/s, eta: 2:06:42, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:27:24] ppocr INFO: epoch: [7/15], global_step: 4300, lr: 0.000039, loss: 2.839112, loss_shrink_maps: 2.108113, loss_threshold_maps: 0.414856, loss_binary_maps: 0.337470, loss_cbn: 0.000000, avg_reader_cost: 1.26299 s, avg_batch_cost: 1.51322 s, avg_samples: 4.0, ips: 2.64336 samples/s, eta: 2:04:34, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:30:00] ppocr INFO: epoch: [7/15], global_step: 4400, lr: 0.000038, loss: 2.951332, loss_shrink_maps: 2.166331, loss_threshold_maps: 0.464828, loss_binary_maps: 0.343933, loss_cbn: 0.000000, avg_reader_cost: 1.31345 s, avg_batch_cost: 1.55966 s, avg_samples: 4.0, ips: 2.56467 samples/s, eta: 2:02:31, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:31:59] ppocr INFO: save model in ./output/guji_det_mobile_full\latest
+[2026/04/02 19:32:40] ppocr INFO: epoch: [8/15], global_step: 4500, lr: 0.000037, loss: 2.786029, loss_shrink_maps: 2.030391, loss_threshold_maps: 0.424453, loss_binary_maps: 0.327828, loss_cbn: 0.000000, avg_reader_cost: 1.35232 s, avg_batch_cost: 1.59729 s, avg_samples: 4.0, ips: 2.50425 samples/s, eta: 2:00:28, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:37:36] ppocr INFO: cur metric, precision: 0.01079136690647482, recall: 0.00022791157031071943, hmean: 0.0004463953574882821, fps: 1.7787124713165505
+[2026/04/02 19:37:37] ppocr INFO: save best model is to ./output/guji_det_mobile_full\best_accuracy
+[2026/04/02 19:37:37] ppocr INFO: best metric, hmean: 0.0004463953574882821, is_float16: False, precision: 0.01079136690647482, recall: 0.00022791157031071943, fps: 1.7787124713165505, best_epoch: 8
+[2026/04/02 19:40:14] ppocr INFO: epoch: [8/15], global_step: 4600, lr: 0.000037, loss: 2.787879, loss_shrink_maps: 2.026415, loss_threshold_maps: 0.424110, loss_binary_maps: 0.331679, loss_cbn: 0.000000, avg_reader_cost: 1.32285 s, avg_batch_cost: 1.56918 s, avg_samples: 4.0, ips: 2.54911 samples/s, eta: 1:58:23, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:42:53] ppocr INFO: epoch: [8/15], global_step: 4700, lr: 0.000036, loss: 2.854241, loss_shrink_maps: 2.057958, loss_threshold_maps: 0.443125, loss_binary_maps: 0.332048, loss_cbn: 0.000000, avg_reader_cost: 1.35081 s, avg_batch_cost: 1.59173 s, avg_samples: 4.0, ips: 2.51299 samples/s, eta: 1:56:18, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:45:37] ppocr INFO: epoch: [8/15], global_step: 4800, lr: 0.000035, loss: 2.713822, loss_shrink_maps: 1.948410, loss_threshold_maps: 0.433859, loss_binary_maps: 0.323566, loss_cbn: 0.000000, avg_reader_cost: 1.39240 s, avg_batch_cost: 1.63496 s, avg_samples: 4.0, ips: 2.44654 samples/s, eta: 1:54:16, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:48:18] ppocr INFO: epoch: [8/15], global_step: 4900, lr: 0.000034, loss: 2.762299, loss_shrink_maps: 2.000563, loss_threshold_maps: 0.428961, loss_binary_maps: 0.335654, loss_cbn: 0.000000, avg_reader_cost: 1.36209 s, avg_batch_cost: 1.61341 s, avg_samples: 4.0, ips: 2.47922 samples/s, eta: 1:52:11, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:50:58] ppocr INFO: epoch: [8/15], global_step: 5000, lr: 0.000034, loss: 2.663736, loss_shrink_maps: 1.952631, loss_threshold_maps: 0.427366, loss_binary_maps: 0.323738, loss_cbn: 0.000000, avg_reader_cost: 1.34698 s, avg_batch_cost: 1.59925 s, avg_samples: 4.0, ips: 2.50118 samples/s, eta: 1:50:02, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:53:36] ppocr INFO: epoch: [8/15], global_step: 5100, lr: 0.000033, loss: 2.843244, loss_shrink_maps: 2.070373, loss_threshold_maps: 0.443909, loss_binary_maps: 0.322168, loss_cbn: 0.000000, avg_reader_cost: 1.33407 s, avg_batch_cost: 1.57589 s, avg_samples: 4.0, ips: 2.53825 samples/s, eta: 1:47:51, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:53:55] ppocr INFO: save model in ./output/guji_det_mobile_full\latest
+[2026/04/02 19:56:17] ppocr INFO: epoch: [9/15], global_step: 5200, lr: 0.000032, loss: 2.756958, loss_shrink_maps: 1.994073, loss_threshold_maps: 0.431226, loss_binary_maps: 0.324553, loss_cbn: 0.000000, avg_reader_cost: 1.37888 s, avg_batch_cost: 1.61592 s, avg_samples: 4.0, ips: 2.47537 samples/s, eta: 1:45:40, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 19:58:48] ppocr INFO: epoch: [9/15], global_step: 5300, lr: 0.000031, loss: 2.663739, loss_shrink_maps: 1.911858, loss_threshold_maps: 0.426446, loss_binary_maps: 0.317365, loss_cbn: 0.000000, avg_reader_cost: 1.26918 s, avg_batch_cost: 1.50207 s, avg_samples: 4.0, ips: 2.66299 samples/s, eta: 1:43:20, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:01:24] ppocr INFO: epoch: [9/15], global_step: 5400, lr: 0.000031, loss: 2.756825, loss_shrink_maps: 1.974299, loss_threshold_maps: 0.437947, loss_binary_maps: 0.312458, loss_cbn: 0.000000, avg_reader_cost: 1.32176 s, avg_batch_cost: 1.56693 s, avg_samples: 4.0, ips: 2.55276 samples/s, eta: 1:41:05, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:04:04] ppocr INFO: epoch: [9/15], global_step: 5500, lr: 0.000030, loss: 2.554384, loss_shrink_maps: 1.853806, loss_threshold_maps: 0.415292, loss_binary_maps: 0.303198, loss_cbn: 0.000000, avg_reader_cost: 1.36920 s, avg_batch_cost: 1.59855 s, avg_samples: 4.0, ips: 2.50227 samples/s, eta: 1:38:52, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:06:41] ppocr INFO: epoch: [9/15], global_step: 5600, lr: 0.000029, loss: 2.747411, loss_shrink_maps: 2.007313, loss_threshold_maps: 0.439334, loss_binary_maps: 0.309818, loss_cbn: 0.000000, avg_reader_cost: 1.32511 s, avg_batch_cost: 1.56347 s, avg_samples: 4.0, ips: 2.55842 samples/s, eta: 1:36:35, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:09:18] ppocr INFO: epoch: [9/15], global_step: 5700, lr: 0.000028, loss: 2.613960, loss_shrink_maps: 1.902924, loss_threshold_maps: 0.405412, loss_binary_maps: 0.303372, loss_cbn: 0.000000, avg_reader_cost: 1.34021 s, avg_batch_cost: 1.57517 s, avg_samples: 4.0, ips: 2.53941 samples/s, eta: 1:34:18, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:10:43] ppocr INFO: save model in ./output/guji_det_mobile_full\latest
+[2026/04/02 20:12:00] ppocr INFO: epoch: [10/15], global_step: 5800, lr: 0.000027, loss: 2.558447, loss_shrink_maps: 1.861528, loss_threshold_maps: 0.405935, loss_binary_maps: 0.298648, loss_cbn: 0.000000, avg_reader_cost: 1.40523 s, avg_batch_cost: 1.61645 s, avg_samples: 4.0, ips: 2.47455 samples/s, eta: 1:32:02, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:14:35] ppocr INFO: epoch: [10/15], global_step: 5900, lr: 0.000027, loss: 2.575984, loss_shrink_maps: 1.831247, loss_threshold_maps: 0.412729, loss_binary_maps: 0.300390, loss_cbn: 0.000000, avg_reader_cost: 1.30846 s, avg_batch_cost: 1.54807 s, avg_samples: 4.0, ips: 2.58386 samples/s, eta: 1:29:42, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:17:13] ppocr INFO: epoch: [10/15], global_step: 6000, lr: 0.000026, loss: 2.513004, loss_shrink_maps: 1.824849, loss_threshold_maps: 0.400222, loss_binary_maps: 0.295868, loss_cbn: 0.000000, avg_reader_cost: 1.34774 s, avg_batch_cost: 1.57884 s, avg_samples: 4.0, ips: 2.53350 samples/s, eta: 1:27:24, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:21:08] ppocr INFO: cur metric, precision: 0.076163610719323, recall: 0.00410240826559295, hmean: 0.00778546712802768, fps: 1.9762184809229097
+[2026/04/02 20:21:08] ppocr INFO: save best model is to ./output/guji_det_mobile_full\best_accuracy
+[2026/04/02 20:21:08] ppocr INFO: best metric, hmean: 0.00778546712802768, is_float16: False, precision: 0.076163610719323, recall: 0.00410240826559295, fps: 1.9762184809229097, best_epoch: 10
+[2026/04/02 20:23:34] ppocr INFO: epoch: [10/15], global_step: 6100, lr: 0.000025, loss: 2.449483, loss_shrink_maps: 1.752166, loss_threshold_maps: 0.406672, loss_binary_maps: 0.273652, loss_cbn: 0.000000, avg_reader_cost: 1.21840 s, avg_batch_cost: 1.45846 s, avg_samples: 4.0, ips: 2.74261 samples/s, eta: 1:24:57, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:26:07] ppocr INFO: epoch: [10/15], global_step: 6200, lr: 0.000024, loss: 2.468015, loss_shrink_maps: 1.789396, loss_threshold_maps: 0.393234, loss_binary_maps: 0.284639, loss_cbn: 0.000000, avg_reader_cost: 1.29550 s, avg_batch_cost: 1.52701 s, avg_samples: 4.0, ips: 2.61950 samples/s, eta: 1:22:35, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:28:46] ppocr INFO: epoch: [10/15], global_step: 6300, lr: 0.000023, loss: 2.576068, loss_shrink_maps: 1.881703, loss_threshold_maps: 0.408780, loss_binary_maps: 0.287433, loss_cbn: 0.000000, avg_reader_cost: 1.35759 s, avg_batch_cost: 1.59108 s, avg_samples: 4.0, ips: 2.51401 samples/s, eta: 1:20:16, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:31:11] ppocr INFO: save model in ./output/guji_det_mobile_full\latest
+[2026/04/02 20:31:11] ppocr INFO: save model in ./output/guji_det_mobile_full\iter_epoch_10
+[2026/04/02 20:31:28] ppocr INFO: epoch: [11/15], global_step: 6400, lr: 0.000022, loss: 2.590890, loss_shrink_maps: 1.879986, loss_threshold_maps: 0.417168, loss_binary_maps: 0.285505, loss_cbn: 0.000000, avg_reader_cost: 1.38652 s, avg_batch_cost: 1.61586 s, avg_samples: 4.0, ips: 2.47547 samples/s, eta: 1:17:55, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:34:10] ppocr INFO: epoch: [11/15], global_step: 6500, lr: 0.000022, loss: 2.586317, loss_shrink_maps: 1.885258, loss_threshold_maps: 0.439495, loss_binary_maps: 0.286819, loss_cbn: 0.000000, avg_reader_cost: 1.37575 s, avg_batch_cost: 1.61576 s, avg_samples: 4.0, ips: 2.47562 samples/s, eta: 1:15:36, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:36:46] ppocr INFO: epoch: [11/15], global_step: 6600, lr: 0.000021, loss: 2.407851, loss_shrink_maps: 1.689742, loss_threshold_maps: 0.410866, loss_binary_maps: 0.272331, loss_cbn: 0.000000, avg_reader_cost: 1.32431 s, avg_batch_cost: 1.56128 s, avg_samples: 4.0, ips: 2.56200 samples/s, eta: 1:13:13, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:39:21] ppocr INFO: epoch: [11/15], global_step: 6700, lr: 0.000020, loss: 2.407874, loss_shrink_maps: 1.699875, loss_threshold_maps: 0.397239, loss_binary_maps: 0.266721, loss_cbn: 0.000000, avg_reader_cost: 1.31489 s, avg_batch_cost: 1.55067 s, avg_samples: 4.0, ips: 2.57953 samples/s, eta: 1:10:50, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:41:56] ppocr INFO: epoch: [11/15], global_step: 6800, lr: 0.000019, loss: 2.605888, loss_shrink_maps: 1.894875, loss_threshold_maps: 0.427830, loss_binary_maps: 0.287623, loss_cbn: 0.000000, avg_reader_cost: 1.30968 s, avg_batch_cost: 1.54868 s, avg_samples: 4.0, ips: 2.58285 samples/s, eta: 1:08:26, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:44:30] ppocr INFO: epoch: [11/15], global_step: 6900, lr: 0.000018, loss: 2.344553, loss_shrink_maps: 1.714420, loss_threshold_maps: 0.395723, loss_binary_maps: 0.258076, loss_cbn: 0.000000, avg_reader_cost: 1.31415 s, avg_batch_cost: 1.54600 s, avg_samples: 4.0, ips: 2.58733 samples/s, eta: 1:06:02, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:47:11] ppocr INFO: epoch: [11/15], global_step: 7000, lr: 0.000018, loss: 2.544962, loss_shrink_maps: 1.838523, loss_threshold_maps: 0.436059, loss_binary_maps: 0.275690, loss_cbn: 0.000000, avg_reader_cost: 1.36827 s, avg_batch_cost: 1.60284 s, avg_samples: 4.0, ips: 2.49558 samples/s, eta: 1:03:39, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:47:59] ppocr INFO: save model in ./output/guji_det_mobile_full\latest
+[2026/04/02 20:49:49] ppocr INFO: epoch: [12/15], global_step: 7100, lr: 0.000017, loss: 2.340473, loss_shrink_maps: 1.716691, loss_threshold_maps: 0.402518, loss_binary_maps: 0.258270, loss_cbn: 0.000000, avg_reader_cost: 1.35702 s, avg_batch_cost: 1.58318 s, avg_samples: 4.0, ips: 2.52656 samples/s, eta: 1:01:14, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:52:29] ppocr INFO: epoch: [12/15], global_step: 7200, lr: 0.000016, loss: 2.428188, loss_shrink_maps: 1.730801, loss_threshold_maps: 0.401106, loss_binary_maps: 0.258948, loss_cbn: 0.000000, avg_reader_cost: 1.36190 s, avg_batch_cost: 1.60191 s, avg_samples: 4.0, ips: 2.49702 samples/s, eta: 0:58:51, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:55:14] ppocr INFO: epoch: [12/15], global_step: 7300, lr: 0.000015, loss: 2.346511, loss_shrink_maps: 1.690030, loss_threshold_maps: 0.405785, loss_binary_maps: 0.253775, loss_cbn: 0.000000, avg_reader_cost: 1.40990 s, avg_batch_cost: 1.64421 s, avg_samples: 4.0, ips: 2.43279 samples/s, eta: 0:56:28, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 20:57:57] ppocr INFO: epoch: [12/15], global_step: 7400, lr: 0.000015, loss: 2.340495, loss_shrink_maps: 1.659058, loss_threshold_maps: 0.423572, loss_binary_maps: 0.251798, loss_cbn: 0.000000, avg_reader_cost: 1.40287 s, avg_batch_cost: 1.63234 s, avg_samples: 4.0, ips: 2.45046 samples/s, eta: 0:54:05, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:00:26] ppocr INFO: epoch: [12/15], global_step: 7500, lr: 0.000014, loss: 2.557736, loss_shrink_maps: 1.841160, loss_threshold_maps: 0.441302, loss_binary_maps: 0.264616, loss_cbn: 0.000000, avg_reader_cost: 1.25583 s, avg_batch_cost: 1.49194 s, avg_samples: 4.0, ips: 2.68107 samples/s, eta: 0:51:37, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:04:32] ppocr INFO: cur metric, precision: 0.21802002224694106, recall: 0.01489022259363367, hmean: 0.027876546721661212, fps: 1.9800714666313135
+[2026/04/02 21:04:33] ppocr INFO: save best model is to ./output/guji_det_mobile_full\best_accuracy
+[2026/04/02 21:04:33] ppocr INFO: best metric, hmean: 0.027876546721661212, is_float16: False, precision: 0.21802002224694106, recall: 0.01489022259363367, fps: 1.9800714666313135, best_epoch: 12
+[2026/04/02 21:07:02] ppocr INFO: epoch: [12/15], global_step: 7600, lr: 0.000013, loss: 2.372043, loss_shrink_maps: 1.719355, loss_threshold_maps: 0.402038, loss_binary_maps: 0.247568, loss_cbn: 0.000000, avg_reader_cost: 1.25670 s, avg_batch_cost: 1.49307 s, avg_samples: 4.0, ips: 2.67904 samples/s, eta: 0:49:09, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:08:49] ppocr INFO: save model in ./output/guji_det_mobile_full\latest
+[2026/04/02 21:09:43] ppocr INFO: epoch: [13/15], global_step: 7700, lr: 0.000012, loss: 2.400792, loss_shrink_maps: 1.729774, loss_threshold_maps: 0.427978, loss_binary_maps: 0.247218, loss_cbn: 0.000000, avg_reader_cost: 1.38043 s, avg_batch_cost: 1.60755 s, avg_samples: 4.0, ips: 2.48826 samples/s, eta: 0:46:42, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:12:22] ppocr INFO: epoch: [13/15], global_step: 7800, lr: 0.000012, loss: 2.361566, loss_shrink_maps: 1.677795, loss_threshold_maps: 0.397561, loss_binary_maps: 0.239461, loss_cbn: 0.000000, avg_reader_cost: 1.35940 s, avg_batch_cost: 1.59178 s, avg_samples: 4.0, ips: 2.51292 samples/s, eta: 0:44:16, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:15:02] ppocr INFO: epoch: [13/15], global_step: 7900, lr: 0.000011, loss: 2.343392, loss_shrink_maps: 1.654943, loss_threshold_maps: 0.411227, loss_binary_maps: 0.242748, loss_cbn: 0.000000, avg_reader_cost: 1.36750 s, avg_batch_cost: 1.60185 s, avg_samples: 4.0, ips: 2.49711 samples/s, eta: 0:41:50, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:17:34] ppocr INFO: epoch: [13/15], global_step: 8000, lr: 0.000010, loss: 2.203910, loss_shrink_maps: 1.596051, loss_threshold_maps: 0.402730, loss_binary_maps: 0.226559, loss_cbn: 0.000000, avg_reader_cost: 1.27764 s, avg_batch_cost: 1.51615 s, avg_samples: 4.0, ips: 2.63827 samples/s, eta: 0:39:22, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:20:17] ppocr INFO: epoch: [13/15], global_step: 8100, lr: 0.000010, loss: 2.408032, loss_shrink_maps: 1.768302, loss_threshold_maps: 0.407649, loss_binary_maps: 0.250345, loss_cbn: 0.000000, avg_reader_cost: 1.39659 s, avg_batch_cost: 1.63029 s, avg_samples: 4.0, ips: 2.45356 samples/s, eta: 0:36:56, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:22:54] ppocr INFO: epoch: [13/15], global_step: 8200, lr: 0.000009, loss: 2.283388, loss_shrink_maps: 1.623461, loss_threshold_maps: 0.413473, loss_binary_maps: 0.231193, loss_cbn: 0.000000, avg_reader_cost: 1.33075 s, avg_batch_cost: 1.56741 s, avg_samples: 4.0, ips: 2.55198 samples/s, eta: 0:34:28, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:25:33] ppocr INFO: epoch: [13/15], global_step: 8300, lr: 0.000008, loss: 2.454006, loss_shrink_maps: 1.791398, loss_threshold_maps: 0.424658, loss_binary_maps: 0.237578, loss_cbn: 0.000000, avg_reader_cost: 1.35659 s, avg_batch_cost: 1.59193 s, avg_samples: 4.0, ips: 2.51267 samples/s, eta: 0:32:01, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:25:45] ppocr INFO: save model in ./output/guji_det_mobile_full\latest
+[2026/04/02 21:28:14] ppocr INFO: epoch: [14/15], global_step: 8400, lr: 0.000008, loss: 2.259410, loss_shrink_maps: 1.603217, loss_threshold_maps: 0.414208, loss_binary_maps: 0.226540, loss_cbn: 0.000000, avg_reader_cost: 1.36993 s, avg_batch_cost: 1.60446 s, avg_samples: 4.0, ips: 2.49306 samples/s, eta: 0:29:31, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:31:00] ppocr INFO: epoch: [14/15], global_step: 8500, lr: 0.000007, loss: 2.220034, loss_shrink_maps: 1.581466, loss_threshold_maps: 0.401186, loss_binary_maps: 0.223177, loss_cbn: 0.000000, avg_reader_cost: 1.42256 s, avg_batch_cost: 1.66025 s, avg_samples: 4.0, ips: 2.40927 samples/s, eta: 0:27:04, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:33:45] ppocr INFO: epoch: [14/15], global_step: 8600, lr: 0.000007, loss: 2.212114, loss_shrink_maps: 1.612512, loss_threshold_maps: 0.406628, loss_binary_maps: 0.226717, loss_cbn: 0.000000, avg_reader_cost: 1.41347 s, avg_batch_cost: 1.64874 s, avg_samples: 4.0, ips: 2.42609 samples/s, eta: 0:24:37, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:36:26] ppocr INFO: epoch: [14/15], global_step: 8700, lr: 0.000006, loss: 2.227974, loss_shrink_maps: 1.573902, loss_threshold_maps: 0.407273, loss_binary_maps: 0.226736, loss_cbn: 0.000000, avg_reader_cost: 1.37717 s, avg_batch_cost: 1.61231 s, avg_samples: 4.0, ips: 2.48091 samples/s, eta: 0:22:08, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:39:07] ppocr INFO: epoch: [14/15], global_step: 8800, lr: 0.000006, loss: 2.266739, loss_shrink_maps: 1.638765, loss_threshold_maps: 0.388731, loss_binary_maps: 0.234333, loss_cbn: 0.000000, avg_reader_cost: 1.37267 s, avg_batch_cost: 1.61122 s, avg_samples: 4.0, ips: 2.48259 samples/s, eta: 0:19:39, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:41:45] ppocr INFO: epoch: [14/15], global_step: 8900, lr: 0.000005, loss: 2.411693, loss_shrink_maps: 1.697680, loss_threshold_maps: 0.416317, loss_binary_maps: 0.250800, loss_cbn: 0.000000, avg_reader_cost: 1.33415 s, avg_batch_cost: 1.58027 s, avg_samples: 4.0, ips: 2.53121 samples/s, eta: 0:17:10, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:42:55] ppocr INFO: save model in ./output/guji_det_mobile_full\latest
+[2026/04/02 21:44:24] ppocr INFO: epoch: [15/15], global_step: 9000, lr: 0.000005, loss: 2.246742, loss_shrink_maps: 1.619025, loss_threshold_maps: 0.398514, loss_binary_maps: 0.224326, loss_cbn: 0.000000, avg_reader_cost: 1.35921 s, avg_batch_cost: 1.58751 s, avg_samples: 4.0, ips: 2.51967 samples/s, eta: 0:14:39, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:48:21] ppocr INFO: cur metric, precision: 0.25855210819411295, recall: 0.024690420116994606, hmean: 0.04507628294036061, fps: 1.9756251152674904
+[2026/04/02 21:48:22] ppocr INFO: save best model is to ./output/guji_det_mobile_full\best_accuracy
+[2026/04/02 21:48:22] ppocr INFO: best metric, hmean: 0.04507628294036061, is_float16: False, precision: 0.25855210819411295, recall: 0.024690420116994606, fps: 1.9756251152674904, best_epoch: 15
+[2026/04/02 21:50:49] ppocr INFO: epoch: [15/15], global_step: 9100, lr: 0.000004, loss: 2.451028, loss_shrink_maps: 1.785634, loss_threshold_maps: 0.428036, loss_binary_maps: 0.245444, loss_cbn: 0.000000, avg_reader_cost: 1.23269 s, avg_batch_cost: 1.47066 s, avg_samples: 4.0, ips: 2.71987 samples/s, eta: 0:12:09, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:53:30] ppocr INFO: epoch: [15/15], global_step: 9200, lr: 0.000004, loss: 2.235229, loss_shrink_maps: 1.591524, loss_threshold_maps: 0.405885, loss_binary_maps: 0.222937, loss_cbn: 0.000000, avg_reader_cost: 1.38069 s, avg_batch_cost: 1.61130 s, avg_samples: 4.0, ips: 2.48246 samples/s, eta: 0:09:39, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:56:09] ppocr INFO: epoch: [15/15], global_step: 9300, lr: 0.000003, loss: 2.409464, loss_shrink_maps: 1.736326, loss_threshold_maps: 0.419890, loss_binary_maps: 0.244493, loss_cbn: 0.000000, avg_reader_cost: 1.35331 s, avg_batch_cost: 1.58610 s, avg_samples: 4.0, ips: 2.52192 samples/s, eta: 0:07:09, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 21:58:46] ppocr INFO: epoch: [15/15], global_step: 9400, lr: 0.000003, loss: 2.272307, loss_shrink_maps: 1.645836, loss_threshold_maps: 0.411721, loss_binary_maps: 0.225612, loss_cbn: 0.000000, avg_reader_cost: 1.34211 s, avg_batch_cost: 1.57257 s, avg_samples: 4.0, ips: 2.54361 samples/s, eta: 0:04:39, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 22:01:24] ppocr INFO: epoch: [15/15], global_step: 9500, lr: 0.000003, loss: 2.348994, loss_shrink_maps: 1.668077, loss_threshold_maps: 0.409711, loss_binary_maps: 0.235954, loss_cbn: 0.000000, avg_reader_cost: 1.34465 s, avg_batch_cost: 1.57742 s, avg_samples: 4.0, ips: 2.53579 samples/s, eta: 0:02:09, max_mem_reserved: 17348 MB, max_mem_allocated: 4855 MB
+[2026/04/02 22:03:36] ppocr INFO: save model in ./output/guji_det_mobile_full\latest
+[2026/04/02 22:03:36] ppocr INFO: best metric, hmean: 0.04507628294036061, is_float16: False, precision: 0.25855210819411295, recall: 0.024690420116994606, fps: 1.9756251152674904, best_epoch: 15

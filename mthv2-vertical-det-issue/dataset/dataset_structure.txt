@@ -1,0 +1,25 @@
+mthv2-paddleocr-dataset/
+├── guji_raw/
+│   ├── train/
+│   ├── val/
+│   └── test/
+├── guji_det/
+│   ├── images/
+│   │   ├── train/
+│   │   ├── val/
+│   │   └── test/
+│   ├── train_label.txt
+│   ├── val_label.txt
+│   └── test_label.txt
+├── guji_rec/
+│   ├── images/
+│   │   ├── train/
+│   │   ├── val/
+│   │   └── test/
+│   ├── train_list.txt
+│   ├── val_list.txt
+│   ├── test_list.txt
+│   └── custom_dict.txt
+└── meta/
+    ├── page_manifest.jsonl
+    └── summary.json

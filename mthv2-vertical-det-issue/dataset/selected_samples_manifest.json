@@ -1,0 +1,162 @@
+[
+  {
+    "split": "train",
+    "relative_path": "images/train/MTH1000__01-V001P000C.png",
+    "file_name": "MTH1000__01-V001P000C.png",
+    "source_subset": "MTH1000",
+    "image_size": {
+      "width": 1392,
+      "height": 2295
+    },
+    "box_count": 14,
+    "first_5_transcriptions": [
+      "序",
+      "中華民國廿四年七月宋藏遺珍旣印成凡得佛教孤",
+      "存古藉四十六種分裝一百廿冊隸上中下三集謹為",
+      "述印布因緣以弁於首曰初民國廿年同人影印宋磧",
+      "砂藏經以中有缺佚屬僧範成師走各名山古刹搜訪"
+    ],
+    "original_attachment": "samples/original/train__MTH1000__01-V001P000C.png",
+    "visualized_attachment": "samples/visualized/train__MTH1000__01-V001P000C__vis.png"
+  },
+  {
+    "split": "train",
+    "relative_path": "images/train/MTH1200__GL_1054_1_11.jpg",
+    "file_name": "MTH1200__GL_1054_1_11.jpg",
+    "source_subset": "MTH1200",
+    "image_size": {
+      "width": 6000,
+      "height": 3900
+    },
+    "box_count": 32,
+    "first_5_transcriptions": [
+      "衆經經目卷卷一第十一張肆文生",
+      "普門品經一卷𣈆世祇宻多譯",
+      "右二經同本異譯",
+      "老女人經一卷",
+      "吴世支謙譯"
+    ],
+    "original_attachment": "samples/original/train__MTH1200__GL_1054_1_11.jpg",
+    "visualized_attachment": "samples/visualized/train__MTH1200__GL_1054_1_11__vis.png"
+  },
+  {
+    "split": "train",
+    "relative_path": "images/train/TKH__0001_001_26_01.jpg",
+    "file_name": "TKH__0001_001_26_01.jpg",
+    "source_subset": "TKH",
+    "image_size": {
+      "width": 2400,
+      "height": 1560
+    },
+    "box_count": 22,
+    "first_5_transcriptions": [
+      "大般若波羅蜜多經卷第一天",
+      "大唐三藏聖教序太宗文皇帝製",
+      "盖聞二儀有像顯覆載以含生四時",
+      "無形潜寒暑以化物是以窺天鑑地",
+      "庸愚皆識其端眀隂洞陽贒哲罕窮"
+    ],
+    "original_attachment": "samples/original/train__TKH__0001_001_26_01.jpg",
+    "visualized_attachment": "samples/visualized/train__TKH__0001_001_26_01__vis.png"
+  },
+  {
+    "split": "val",
+    "relative_path": "images/val/MTH1000__17-V002P0657.png",
+    "file_name": "MTH1000__17-V002P0657.png",
+    "source_subset": "MTH1000",
+    "image_size": {
+      "width": 2338,
+      "height": 3392
+    },
+    "box_count": 12,
+    "first_5_transcriptions": [
+      "可得非如來法性中色界乃至眼觸爲縁所",
+      "生諸受可得非眼界真如中如來真如可得",
+      "非如來真如中眼界真如可得非色界乃至",
+      "眼觸爲縁所生諸受真如中如來真如可得",
+      "非如來真如中色界乃至眼觸爲縁所生諸"
+    ],
+    "original_attachment": "samples/original/val__MTH1000__17-V002P0657.png",
+    "visualized_attachment": "samples/visualized/val__MTH1000__17-V002P0657__vis.png"
+  },
+  {
+    "split": "val",
+    "relative_path": "images/val/MTH1200__GL_807_1_12.jpg",
+    "file_name": "MTH1200__GL_807_1_12.jpg",
+    "source_subset": "MTH1200",
+    "image_size": {
+      "width": 6000,
+      "height": 3900
+    },
+    "box_count": 65,
+    "first_5_transcriptions": [
+      "隂持入經卷上第十二張甚得加",
+      "善又未在#中間瞢瞢後受𤷻身此",
+      "身更苦斯為痛矣𧗪家意在空不能",
+      "空空不色天樂空心結在之世有佛",
+      "如恒沙而巳不能受閒福盡入三#"
+    ],
+    "original_attachment": "samples/original/val__MTH1200__GL_807_1_12.jpg",
+    "visualized_attachment": "samples/visualized/val__MTH1200__GL_807_1_12__vis.png"
+  },
+  {
+    "split": "val",
+    "relative_path": "images/val/MTH1000__23-V015P0402.png",
+    "file_name": "MTH1000__23-V015P0402.png",
+    "source_subset": "MTH1000",
+    "image_size": {
+      "width": 2402,
+      "height": 3424
+    },
+    "box_count": 243,
+    "first_5_transcriptions": [
+      "鉢底",
+      "八十",
+      "三",
+      "布囉嚩",
+      "二"
+    ],
+    "original_attachment": "samples/original/val__MTH1000__23-V015P0402.png",
+    "visualized_attachment": "samples/visualized/val__MTH1000__23-V015P0402__vis.png"
+  },
+  {
+    "split": "test",
+    "relative_path": "images/test/MTH1200__GL_1047_1_11.jpg",
+    "file_name": "MTH1200__GL_1047_1_11.jpg",
+    "source_subset": "MTH1200",
+    "image_size": {
+      "width": 6000,
+      "height": 3900
+    },
+    "box_count": 28,
+    "first_5_transcriptions": [
+      "𥼶迦譜卷第一第十一張彩者多",
+      "脾右脾王皆壽十万歳従歡喜王皆",
+      "壽八万四千歳従𢙣𫝹遮迦越殺一",
+      "牛祠祀𡧱命失金輪得銀輪主三天",
+      "下壽万𡻕堅𫝹王作鎧壽五千𡻕得"
+    ],
+    "original_attachment": "samples/original/test__MTH1200__GL_1047_1_11.jpg",
+    "visualized_attachment": "samples/visualized/test__MTH1200__GL_1047_1_11__vis.png"
+  },
+  {
+    "split": "test",
+    "relative_path": "images/test/MTH1000__85-V095P0199.png",
+    "file_name": "MTH1000__85-V095P0199.png",
+    "source_subset": "MTH1000",
+    "image_size": {
+      "width": 2466,
+      "height": 3456
+    },
+    "box_count": 407,
+    "first_5_transcriptions": [
+      "則同於輪王相也而晏子云橘生江北",
+      "化而爲枳今大興長安率栽橘樹況由",
+      "來無華草藥木人難名記今竝自形諸",
+      "此靈𠇲章表月有具左右史言事備刊",
+      "謹略要祥以明福應庶奉法式釋種感"
+    ],
+    "original_attachment": "samples/original/test__MTH1000__85-V095P0199.png",
+    "visualized_attachment": "samples/visualized/test__MTH1000__85-V095P0199__vis.png"
+  }
+]
